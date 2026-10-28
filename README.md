@@ -1,103 +1,91 @@
-#  Sri Japji Kaur Dardi
+# Sri Japji Kaur Dardi
 
-**Biomedical AI Engineer** | **NLP & Signal Processing Researcher** | **B.Tech Biomedical Engineering @ TIET**
+**Applied AI & Automation | Biomedical Engineering + Computer Science Minor | TIET '27**
 
----
+Hi! I'm a final-year **Biomedical Engineering** student pursuing a **Minor in Computer Science** at **Thapar Institute of Engineering & Technology (TIET)**, graduating in 2027.
 
-##  About Me
+I'm interested in building technology that connects **AI, software, and real-world engineering**. I enjoy exploring ideas, working through technical challenges, developing applications, integrating systems, and improving them through testing and debugging. My projects span AI and machine learning, automation, backend applications, physiological modeling, sensor-based monitoring, and biomedical design.
 
-I'm passionate about building **AI systems that solve real clinical problems**—combining biomedical engineering expertise with modern machine learning to create interpretable, deployable healthcare solutions.
+I'm always learning, particularly in **applied AI, software engineering, and biomedical technology**.
 
-Currently focused on:
-- **Physics-Informed Neural Networks (PINNs)** for cardiovascular hemodynamics & stroke-risk prediction
-- **Explainable AI (XAI)** for clinical adoption of ML models
-- **Multilingual NLP pipelines** for global healthcare localization
-- **Acoustic biomarkers** for non-invasive disease screening
+## What I'm Interested In
 
----
+- **Applied AI & automation:** LLM-powered applications, intelligent workflows, API integration
+- **Software development:** Python, backend services, databases, testing, and integration
+- **Machine learning:** predictive modeling, evaluation, explainability, and signal processing
+- **Biomedical engineering:** healthcare technology, physiological modeling, instrumentation, and sensor systems
+- **Prototyping:** hardware-software integration, CAD, and rapid prototyping
 
-##  Experience
+## Experience
 
-**AI/ML Engineer Intern** — *Sun Life Global Solutions* (Jun–Aug 2025)
-- Architected end-to-end multilingual NLP pipeline across 30+ regional locales (ASR → NMT → TTS)
-- Engineered neural voice synthesis with accent preservation; reduced localization turnaround by **60%**
-- Deployed fully automated video-dubbing pipeline across APAC & NA business units
-- Optimized cross-functional pipeline throughput by **35%** via modular Python-based parallelization
+**AI/ML Engineer Intern — Vaccine Panda** | Jun–Aug 2026  
+Contributed within a production engineering environment, collaborating on technical tasks, troubleshooting, and iterative development. Specific project details remain confidential.
 
----
+**AI/ML Project Intern — Sun Life Global Solutions** | Jun–Aug 2025  
+Worked on a multilingual audio/video localization workflow involving speech-to-text, translation, text-to-speech, and audio/video synchronization across 30+ locales, with a focus on automation, integration, and testing.
 
-##  Active Research Projects
+## Projects & Technical Work
 
-### **Physics-Informed Neural Network — Cerebral Hemodynamics Simulator** (2025–Present)
-Developing PINN-based deep learning model to simulate cerebral blood flow in the Circle of Willis for real-time stroke-risk stratification.
-- **Target**: ≥90% accuracy vs. ANSYS Fluent/OpenFOAM at **10× faster inference**
-- **Tech**: PyTorch, Physics-informed loss terms, CFD constraints, clinical datasets (OASIS-3/ADNI)
--  [**Detailed Methodology & Architecture**](./projects/pinn-cerebral-hemodynamics.md)
+### AI, Machine Learning & Biomedical Computing
 
-### **Passive Acoustic OSA Screening — ML Pipeline** (2025–Present)
-Non-invasive obstructive sleep apnea screening using acoustic signal features + supervised classification with explainable AI layer.
-- **Target**: ≥85% sensitivity with SHAP-based biomarker extraction
-- **Tech**: Librosa, Scikit-learn, SHAP, Random Forest/SVM
--  [**Signal Processing & XAI Methodology**](./projects/osa-screening-pipeline.md)
+**[T2D Digital Twin — Glucose Risk Forecasting](https://github.com/Srijapjikdardi/t2d-digital-twin)**  
+Developed a proof-of-concept for forecasting high- and low-glucose risk two hours ahead using **simulated patient and wearable-style data**. Explored physiological simulation, gradient-boosting models, patient-level evaluation, SHAP explanations, and a Streamlit interface.
 
----
+**[Passive Acoustic OSA Screening](https://github.com/Srijapjikdardi/osa-acoustic-screening)**  
+Exploring non-contact obstructive sleep apnea screening through ambient audio analysis, acoustic feature extraction, supervised classification, and explainable ML. Focus areas include signal quality, model evaluation, and practical deployment considerations.
 
-##  Technical Stack
+**Physics-Informed Neural Network — Cerebral Hemodynamics** · *Ongoing; private repository*  
+Exploring physics-informed neural networks for cerebral blood-flow simulation, combining physiological equations with machine learning to investigate efficient computational modeling.
 
-**Languages**: Python, C++, Java, SQL, MATLAB  
-**ML/AI**: PyTorch, Scikit-learn, Librosa, NumPy, Pandas, SHAP, Transformers  
-**Specializations**: Deep Learning, NLP, Signal Processing, PINNs, XAI, Physics-Informed Learning, Neural Voice Synthesis  
-**Tools**: Git, Linux, Arduino (C++), SolidWorks, Jupyter, Weights & Biases
+### Applied AI, Software & Data
 
----
+**Task Management API with GenAI Assistant** · *In progress*  
+Building a task-management application combining a **Java Spring Boot REST API** with a **Python FastAPI** service for LLM-powered task summaries and subtask suggestions. Exploring service integration, persistence, and containerized development.
 
-##  Education
+**E-Commerce Data Pipeline & Operations Dashboard** · *In progress*  
+Working with **SQL** and **Excel** to analyze sales and customer activity, including joins, CTEs, window functions, customer segmentation, and interactive operational reporting.
 
-**B.Tech Biomedical Engineering** — Thapar Institute of Engineering & Technology (TIET), Patiala  
-- Major CGPA: **8.37/10.0** | Minor in CS&E CGPA: **9.33/10.0**
-- Coursework: Data Structures & Algorithms, OS, DBMS, ML, Biomedical Signal Processing
+**Linux Storage I/O Monitor** · *In progress*  
+Developing a **Go** service that reads Linux storage statistics from `/proc/diskstats` and exposes device-level performance metrics. Exploring testing, Docker packaging, and Kubernetes deployment configuration.
 
-**Certifications**: 
-- Unlocking AI for Everyone (Microsoft/NCVET/Skill India)
-- Fundamentals of Artificial Intelligence (Wadhwani Foundation)
-- Destination AI (Sun Life Global Solutions)
+**Party — Full-Stack Web Application** · *Private repository*  
+Working on a web application using **Next.js, React, TypeScript, and FastAPI**, with backend services and database integration. Development remains in progress.
 
----
+**[Python Mini Projects](https://github.com/Srijapjikdardi/python-mini-projects)**  
+Collection of Python practice applications, including **Snake & Ladders**, a calculator, a quiz engine, and a number-guessing game. Built to explore programming fundamentals and interactive logic.
 
-##  Featured Projects
+### Biomedical Devices, Sensors & Design
 
-| Project | Tech | Focus |
-|---------|------|-------|
-| [**PINN Cerebral Hemodynamics**](./projects/pinn-cerebral-hemodynamics.md) | PyTorch, Physics Loss | Stroke-risk prediction via fluid dynamics |
-| [**OSA Acoustic Screening**](./projects/osa-screening-pipeline.md) | Librosa, SHAP, ML | Non-invasive biomarker detection + XAI |
-| [**Whisper Dub Alchemy**](https://github.com/Srijapjikdardi/whisper-dub-alchemy) | TypeScript, APIs | Audio processing & dubbing workflow |
+**Smart Infant Incubator Parameter Monitoring System** · *Second-year team project*  
+Built a functional student prototype with a five-member team, integrating sensors for environmental parameter monitoring and alerts. The project introduced me to practical instrumentation, sensor integration, and hardware-software troubleshooting. Project report and photographs are available for future documentation.
 
----
+**Biomedical CAD & Rapid Prototyping**  
+Created biomedical design models using **SolidWorks** and explored **FDM 3D printing**, including a skull model, dental implant, and tooth abutment.
 
-##  Interests & Goals
+## Technical Toolkit
 
-- **Clinical AI**: Building interpretable ML models that clinicians trust & adopt
-- **Physics-Informed Learning**: Combining domain knowledge with neural networks for robust predictions
-- **Signal Processing**: Extracting meaningful biomarkers from physiological data
-- **Multilingual AI**: Democratizing AI-powered healthcare across languages & regions
-- **Medical Device Design**: From CAD models to rapid prototyping (SolidWorks, 3D printing)
+| Area | Technologies & Skills |
+| --- | --- |
+| Programming & data | Python, SQL, Java, C, MATLAB; learning Go and TypeScript |
+| AI & machine learning | scikit-learn, pandas, NumPy, SHAP, NLP, model evaluation, LLM API integration |
+| Software & integration | REST APIs, FastAPI, Spring Boot, Git, Linux, debugging, testing |
+| Development tools | Streamlit, PostgreSQL, Docker; exposure to Kubernetes |
+| Biomedical & hardware | Signal processing, sensor integration, biomedical instrumentation, SolidWorks, 3D prototyping |
 
----
+## Education
 
-##  Open to Collaboration
+**Thapar Institute of Engineering & Technology (TIET)**  
+B.Tech, Biomedical Engineering · Minor in Computer Science · **Expected graduation: 2027**  
+**Biomedical Engineering CGPA:** 8.32/10 · **Computer Science Minor CGPA:** 9.33/10
 
-- **Research collaborations** on biomedical AI, signal processing, or clinical decision support
-- **Open-source contributions** to healthcare AI tools & libraries
-- **Mentoring** on biomedical engineering + ML for students/early-career engineers
+## Certifications
 
----
+- **Fundamentals of Artificial Intelligence — Basic Level** — Wadhwani Foundation (June 2026)
+- **Unlocking AI for Everyone (Beginner)** — Microsoft / Skill India, NCVET-recognised NSQF Level 2 (June 2026)
 
-##  Let's Connect
+## Let's Connect
 
-📧 **Email**: [srijapjikdardi@gmail.com](mailto:srijapjikdardi@gmail.com)  
-🔗 **LinkedIn**: [Sri Japji Kaur Dardi](https://linkedin.com/in/srijapjikdardi)  
-💬 **Open to discussions** on biomedical AI, PINNs, clinical ML, or signal processing!
+- [LinkedIn](https://www.linkedin.com/in/sri-japji-kaur-dardi-288357291/)
+- [GitHub](https://github.com/Srijapjikdardi)
 
----
-
-*Last updated: June 2026*
+I'm interested in opportunities and collaborations across **applied AI, automation, software integration, biomedical AI, and medical-device or sensor systems engineering**.
