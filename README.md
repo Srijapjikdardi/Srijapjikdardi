@@ -1,12 +1,14 @@
 # Sri Japji Kaur Dardi
 
-**Applied AI & Automation | Biomedical Engineering + Computer Science Minor | TIET '27**
+**Biomedical Engineering @ TIET '27 | Computer Science Minor | Research | Technology | Data & Analytics | Healthcare Innovation**
 
-Hi! I'm a final-year **Biomedical Engineering** student pursuing a **Minor in Computer Science** at **Thapar Institute of Engineering & Technology (TIET)**, graduating in 2027.
+Hi! I'm a final-year Biomedical Engineering student pursuing a Minor in Computer Science at Thapar Institute of Engineering & Technology (TIET), graduating in 2027.
 
-I'm interested in building technology that connects **AI, software, and real-world engineering**. I enjoy exploring ideas, working through technical challenges, developing applications, integrating systems, and improving them through testing and debugging. My projects span AI and machine learning, automation, backend applications, physiological modeling, sensor-based monitoring, and biomedical design.
+My interests span biomedical engineering, research, data analysis, applied AI, and software development. I enjoy understanding problems across domains, exploring technical solutions, working with data, building projects, and learning new technologies.
 
-I'm always learning, particularly in **applied AI, software engineering, and biomedical technology**.
+Through academic projects, internships, and independent work, I've explored healthcare technology, machine learning, physiological modeling, automation, software applications, and biomedical systems.
+
+I'm always learning and open to opportunities across different technical and research domains.
 
 ## What I'm Interested In
 
@@ -88,4 +90,4 @@ B.Tech, Biomedical Engineering · Minor in Computer Science · **Expected gradua
 - [LinkedIn](https://www.linkedin.com/in/sri-japji-kaur-dardi-288357291/)
 - [GitHub](https://github.com/Srijapjikdardi)
 
-I'm interested in opportunities and collaborations across **applied AI, automation, software integration, biomedical AI, and medical-device or sensor systems engineering**.
+I'm interested in opportunities and collaborations across **research, biomedical engineering, healthcare technology, applied AI, data and analytics, and software development**.
